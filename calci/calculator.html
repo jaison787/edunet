@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+</head>
+<body>
+    <h1>Calculator</h1>
+    <h2> enter 2 numbers </h2>
+     <form action="">
+        <input type="number" name="" id="num1">
+        <input type="number" name="" id="num2">
+    </form>
+        <select name="" id="operator">
+        <option onclick=add() value="+">+</option>
+        <option onclick=sub() value="-">-</option>
+        <option onclick=mul() value="*">*</option>
+        <option onclick=div() value="/">/</option>
+    </select>
+       <h2>
+
+    <button onclick="">
+        Calculate
+    </button>
+    </h2>
+    <script>
+        var a=parseInt(document.getElementById("num1").value)
+        var b=parseInt(document.getElementById("num2").value)
+        var o=document.getElementById("operator").value
+
+        if(o=="+"){
+            add(a,b)
+        }
+        else if(o=="-"){
+            sub(a,b)
+        }
+        else if(o=="*"){
+            mul(a,b)
+        }
+        else if(o=="/"){
+            div(a,b)
+        }
+        function add(a,b){
+            var c=a+b
+            disp(c)
+        }
+        function sub(a,b){
+            var c=a-b
+              disp(c)
+        }  
+        function mul(a,b){
+            var c=a*b
+               disp(c)
+        }
+        function div(a,b){
+            var c=a/b
+               disp(c)
+        }
+
+
+    </script>
+ 
+    
+</body>
+</html>
+
+
+
+
+
+                                            
